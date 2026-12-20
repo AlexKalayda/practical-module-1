@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
+*.pyc
+*.log
+*.sqlite*
+*.db
+results/
+titanic.csv
+test.csv
+*.pem
+*.key
+credentials*
+.DS_Store
